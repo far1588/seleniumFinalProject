@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-03-14T10:42:47 IST" name="Default suite" finished-at="2025-03-14T10:43:39 IST" duration-ms="52103">
+    <groups>
+      <group name="regressionTest">
+        <method signature="category.Category()[pri:0, instance:ecommerce.Admin1.category@70325e14]" name="Category" class="ecommerce.Admin1.category"/>
+        <method signature="category.InsertProdDetails()[pri:0, instance:ecommerce.Admin1.category@70325e14]" name="InsertProdDetails" class="ecommerce.Admin1.category"/>
+        <method signature="category.Subcategory()[pri:0, instance:ecommerce.Admin1.category@70325e14]" name="Subcategory" class="ecommerce.Admin1.category"/>
+      </group> <!-- regressionTest -->
+      <group name="smokeTest">
+        <method signature="category.InsertProductSelectOneDropdown()[pri:0, instance:ecommerce.Admin1.category@70325e14]" name="InsertProductSelectOneDropdown" class="ecommerce.Admin1.category"/>
+      </group> <!-- smokeTest -->
+    </groups>
+    <test started-at="2025-03-14T10:42:47 IST" name="Default test" finished-at="2025-03-14T10:43:39 IST" duration-ms="52103">
+      <class name="ecommerce.Admin1.category">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:42:47 IST" name="configBS" finished-at="2025-03-14T10:42:47 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:42:47 IST" name="configBC" finished-at="2025-03-14T10:42:51 IST" duration-ms="3863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:42:51 IST" name="configBM" finished-at="2025-03-14T10:42:54 IST" duration-ms="3825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="Category()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:42:54 IST" name="Category" finished-at="2025-03-14T10:43:04 IST" duration-ms="9505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Category -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:04 IST" name="configAM" finished-at="2025-03-14T10:43:04 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:04 IST" name="configBM" finished-at="2025-03-14T10:43:06 IST" duration-ms="1542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="InsertProdDetails()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:06 IST" name="InsertProdDetails" finished-at="2025-03-14T10:43:26 IST" duration-ms="20693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InsertProdDetails -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:26 IST" name="configAM" finished-at="2025-03-14T10:43:27 IST" duration-ms="277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:27 IST" name="configBM" finished-at="2025-03-14T10:43:28 IST" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="InsertProductSelectOneDropdown()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:28 IST" name="InsertProductSelectOneDropdown" finished-at="2025-03-14T10:43:28 IST" duration-ms="633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InsertProductSelectOneDropdown -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:28 IST" name="configAM" finished-at="2025-03-14T10:43:29 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:29 IST" name="configBM" finished-at="2025-03-14T10:43:30 IST" duration-ms="1114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="Subcategory()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:30 IST" name="Subcategory" finished-at="2025-03-14T10:43:38 IST" duration-ms="8483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Subcategory -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:38 IST" name="configAM" finished-at="2025-03-14T10:43:38 IST" duration-ms="229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:38 IST" name="configAC" finished-at="2025-03-14T10:43:39 IST" duration-ms="330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:ecommerce.Admin1.category@70325e14]" started-at="2025-03-14T10:43:39 IST" name="configAS" finished-at="2025-03-14T10:43:39 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- ecommerce.Admin1.category -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
